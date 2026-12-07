@@ -1,6 +1,6 @@
 {
-  "fecha_utc": "2026-12-06",
-  "corrida_origen": "scripts/run_daily.sh",
+  "fecha_utc": "2026-12-07",
+  "corrida_origen": "continuacion (en_ejecucion)",
   "tipo": "usdt_ocioso",
   "proporciones": {
     "BTC": 0.17052727027853687,
@@ -11,5 +11,6 @@
     "SPYB": 0.25408377395025417,
     "SMHB": 0.0
   },
-  "publicado_utc": "2026-12-06T06:04:48.068538+00:00"
+  "publicado_utc": "2026-12-07T06:06:49.109075+00:00",
+  "aporte_ref": "2026-12-06T06:04:34Z"
 }
