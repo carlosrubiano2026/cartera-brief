@@ -1,0 +1,168 @@
+{
+  "caduca_utc": "2026-12-08T18:06:47Z",
+  "cartera": {
+    "capturado_utc": "2026-12-07T06:00:15Z",
+    "estado": "DISPONIBLE",
+    "motivo": null,
+    "objetivo_gatillo": "erc",
+    "posiciones": {
+      "BNB": {
+        "desviacion_erc_pp": 0.0,
+        "g1_desviacion": false,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 4.348,
+        "objetivo_portfolio_pct": 10.0,
+        "peso_invertido_pct": 4.349,
+        "ratio_erc": 1.0
+      },
+      "BNSOL": {
+        "desviacion_erc_pp": -3.624,
+        "g1_desviacion": false,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 9.452,
+        "objetivo_portfolio_pct": 10.0,
+        "peso_invertido_pct": 5.828,
+        "ratio_erc": 0.617
+      },
+      "BTC": {
+        "desviacion_erc_pp": -0.686,
+        "g1_desviacion": false,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 13.182,
+        "objetivo_portfolio_pct": 24.0,
+        "peso_invertido_pct": 12.496,
+        "ratio_erc": 0.948
+      },
+      "ETH": {
+        "desviacion_erc_pp": -2.627,
+        "g1_desviacion": false,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 10.046,
+        "objetivo_portfolio_pct": 15.0,
+        "peso_invertido_pct": 7.419,
+        "ratio_erc": 0.739
+      },
+      "PAXG": {
+        "desviacion_erc_pp": 2.111,
+        "g1_desviacion": false,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 27.259,
+        "objetivo_portfolio_pct": 10.0,
+        "peso_invertido_pct": 29.37,
+        "ratio_erc": 1.077
+      },
+      "SMHB": {
+        "desviacion_erc_pp": 5.546,
+        "g1_desviacion": true,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 8.277,
+        "objetivo_portfolio_pct": 10.0,
+        "peso_invertido_pct": 13.823,
+        "ratio_erc": 1.67
+      },
+      "SPYB": {
+        "desviacion_erc_pp": -0.72,
+        "g1_desviacion": false,
+        "g1_ratio": false,
+        "objetivo_erc_pct": 27.435,
+        "objetivo_portfolio_pct": 20.0,
+        "peso_invertido_pct": 26.715,
+        "ratio_erc": 0.974
+      }
+    },
+    "umbrales_g1": {
+      "desviacion_pp": 5.0,
+      "ratio_relativo": 2.0
+    }
+  },
+  "fecha_datos": "2026-12-07",
+  "frescura": {
+    "binance": 0,
+    "fred": 3,
+    "yahoo": 3
+  },
+  "generado_utc": "2026-12-07T06:06:47Z",
+  "modelos": {
+    "bvar_sv": {
+      "en_estres_hoy": false,
+      "es_probabilidad_regimen": true,
+      "estado": "ok",
+      "habilitado": false,
+      "motivo_habilitacion": "en_rodaje",
+      "valor": 0.1839
+    },
+    "dcc": {
+      "en_estres_hoy": false,
+      "es_probabilidad_regimen": false,
+      "estado": "ok",
+      "habilitado": false,
+      "motivo_habilitacion": "en_rodaje",
+      "valor": 0.6082
+    },
+    "gar": {
+      "en_estres_hoy": false,
+      "es_probabilidad_regimen": false,
+      "estado": "no_calculado_hoy",
+      "habilitado": false,
+      "motivo_habilitacion": "en_rodaje",
+      "valor": null
+    },
+    "garch_t": {
+      "en_estres_hoy": true,
+      "es_probabilidad_regimen": false,
+      "estado": "ok",
+      "habilitado": false,
+      "motivo_habilitacion": "en_rodaje",
+      "valor": 0.9129
+    },
+    "ms_var_corto": {
+      "en_estres_hoy": false,
+      "es_probabilidad_regimen": false,
+      "estado": "retirado",
+      "habilitado": false,
+      "motivo_habilitacion": "en_rodaje",
+      "valor": null
+    },
+    "ms_var_largo": {
+      "en_estres_hoy": false,
+      "es_probabilidad_regimen": false,
+      "estado": "ok",
+      "habilitado": false,
+      "motivo_habilitacion": "en_rodaje",
+      "valor": 0.0
+    }
+  },
+  "objetivo": {
+    "fuente": "risk_budgeting_incondicional",
+    "pesos": {
+      "BNB": 0.043484447840704744,
+      "BNSOL": 0.09451964143896838,
+      "BTC": 0.13181760141006144,
+      "ETH": 0.10046093365420937,
+      "PAXG": 0.2725912582890262,
+      "SMHB": 0.08277198884827432,
+      "SPYB": 0.27435412894988565
+    }
+  },
+  "pi": {
+    "estres": null,
+    "fuente": null,
+    "motivo": "menos_de_dos_modelos_habilitados"
+  },
+  "version": 1,
+  "w_star": {
+    "calma": null,
+    "estres": null,
+    "incondicional": {
+      "BNB": 0.043484447840704744,
+      "BNSOL": 0.09451964143896838,
+      "BTC": 0.13181760141006144,
+      "ETH": 0.10046093365420937,
+      "PAXG": 0.2725912582890262,
+      "SMHB": 0.08277198884827432,
+      "SPYB": 0.27435412894988565
+    },
+    "motivo_condicionados": "sin_criterio_preregistrado_de_w_por_regimen",
+    "reestimado_el": "2026-12-07"
+  }
+}
