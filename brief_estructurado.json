@@ -1,73 +1,73 @@
 {
-  "caduca_utc": "2026-12-11T18:05:15Z",
+  "caduca_utc": "2026-12-12T18:04:33Z",
   "cartera": {
-    "capturado_utc": "2026-12-10T06:00:16Z",
+    "capturado_utc": "2026-12-11T06:00:15Z",
     "estado": "DISPONIBLE",
     "motivo": null,
     "objetivo_gatillo": "erc",
     "posiciones": {
       "BNB": {
-        "desviacion_erc_pp": -0.411,
+        "desviacion_erc_pp": -0.349,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 4.348,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 3.938,
-        "ratio_erc": 0.906
+        "peso_invertido_pct": 4.0,
+        "ratio_erc": 0.92
       },
       "BNSOL": {
-        "desviacion_erc_pp": -0.477,
+        "desviacion_erc_pp": -0.661,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 9.452,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 8.975,
-        "ratio_erc": 0.95
+        "peso_invertido_pct": 8.791,
+        "ratio_erc": 0.93
       },
       "BTC": {
-        "desviacion_erc_pp": 0.558,
+        "desviacion_erc_pp": 0.435,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 13.182,
         "objetivo_portfolio_pct": 24.0,
-        "peso_invertido_pct": 13.739,
-        "ratio_erc": 1.042
+        "peso_invertido_pct": 13.617,
+        "ratio_erc": 1.033
       },
       "ETH": {
-        "desviacion_erc_pp": -0.176,
+        "desviacion_erc_pp": -0.064,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 10.046,
         "objetivo_portfolio_pct": 15.0,
-        "peso_invertido_pct": 9.87,
-        "ratio_erc": 0.983
+        "peso_invertido_pct": 9.982,
+        "ratio_erc": 0.994
       },
       "PAXG": {
-        "desviacion_erc_pp": -0.632,
+        "desviacion_erc_pp": -0.554,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 27.259,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 26.627,
-        "ratio_erc": 0.977
+        "peso_invertido_pct": 26.705,
+        "ratio_erc": 0.98
       },
       "SMHB": {
-        "desviacion_erc_pp": 2.383,
+        "desviacion_erc_pp": 2.206,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 8.277,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 10.66,
-        "ratio_erc": 1.288
+        "peso_invertido_pct": 10.484,
+        "ratio_erc": 1.267
       },
       "SPYB": {
-        "desviacion_erc_pp": -1.246,
+        "desviacion_erc_pp": -1.013,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 27.435,
         "objetivo_portfolio_pct": 20.0,
-        "peso_invertido_pct": 26.189,
-        "ratio_erc": 0.955
+        "peso_invertido_pct": 26.422,
+        "ratio_erc": 0.963
       }
     },
     "umbrales_g1": {
@@ -75,13 +75,13 @@
       "ratio_relativo": 2.0
     }
   },
-  "fecha_datos": "2026-12-10",
+  "fecha_datos": "2026-12-11",
   "frescura": {
     "binance": 0,
     "fred": 1,
     "yahoo": 1
   },
-  "generado_utc": "2026-12-10T06:05:15Z",
+  "generado_utc": "2026-12-11T06:04:33Z",
   "modelos": {
     "bvar_sv": {
       "en_estres_hoy": true,
@@ -89,7 +89,7 @@
       "estado": "ok",
       "habilitado": false,
       "motivo_habilitacion": "en_rodaje",
-      "valor": 0.6017
+      "valor": 0.3514
     },
     "dcc": {
       "en_estres_hoy": false,
@@ -113,7 +113,7 @@
       "estado": "ok",
       "habilitado": false,
       "motivo_habilitacion": "en_rodaje",
-      "valor": 0.47
+      "valor": 0.746
     },
     "ms_var_corto": {
       "en_estres_hoy": false,
