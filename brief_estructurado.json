@@ -1,73 +1,73 @@
 {
-  "caduca_utc": "2026-12-16T18:04:58Z",
+  "caduca_utc": "2026-12-17T18:04:51Z",
   "cartera": {
-    "capturado_utc": "2026-12-15T06:00:11Z",
+    "capturado_utc": "2026-12-16T06:00:12Z",
     "estado": "DISPONIBLE",
     "motivo": null,
     "objetivo_gatillo": "erc",
     "posiciones": {
       "BNB": {
-        "desviacion_erc_pp": -0.443,
+        "desviacion_erc_pp": -0.362,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 4.348,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 3.906,
-        "ratio_erc": 0.898
+        "peso_invertido_pct": 3.987,
+        "ratio_erc": 0.917
       },
       "BNSOL": {
-        "desviacion_erc_pp": -0.951,
+        "desviacion_erc_pp": -0.83,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 9.452,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 8.501,
-        "ratio_erc": 0.899
+        "peso_invertido_pct": 8.622,
+        "ratio_erc": 0.912
       },
       "BTC": {
-        "desviacion_erc_pp": -0.07,
+        "desviacion_erc_pp": 0.022,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 13.182,
         "objetivo_portfolio_pct": 24.0,
-        "peso_invertido_pct": 13.112,
-        "ratio_erc": 0.995
+        "peso_invertido_pct": 13.204,
+        "ratio_erc": 1.002
       },
       "ETH": {
-        "desviacion_erc_pp": -0.45,
+        "desviacion_erc_pp": -0.237,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 10.046,
         "objetivo_portfolio_pct": 15.0,
-        "peso_invertido_pct": 9.597,
-        "ratio_erc": 0.955
+        "peso_invertido_pct": 9.809,
+        "ratio_erc": 0.976
       },
       "PAXG": {
-        "desviacion_erc_pp": 0.004,
+        "desviacion_erc_pp": -0.098,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 27.259,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 27.263,
-        "ratio_erc": 1.0
+        "peso_invertido_pct": 27.162,
+        "ratio_erc": 0.996
       },
       "SMHB": {
-        "desviacion_erc_pp": 2.566,
+        "desviacion_erc_pp": 2.575,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 8.277,
         "objetivo_portfolio_pct": 10.0,
-        "peso_invertido_pct": 10.843,
-        "ratio_erc": 1.31
+        "peso_invertido_pct": 10.852,
+        "ratio_erc": 1.311
       },
       "SPYB": {
-        "desviacion_erc_pp": -0.657,
+        "desviacion_erc_pp": -1.071,
         "g1_desviacion": false,
         "g1_ratio": false,
         "objetivo_erc_pct": 27.435,
         "objetivo_portfolio_pct": 20.0,
-        "peso_invertido_pct": 26.778,
-        "ratio_erc": 0.976
+        "peso_invertido_pct": 26.364,
+        "ratio_erc": 0.961
       }
     },
     "umbrales_g1": {
@@ -75,21 +75,21 @@
       "ratio_relativo": 2.0
     }
   },
-  "fecha_datos": "2026-12-15",
+  "fecha_datos": "2026-12-16",
   "frescura": {
     "binance": 0,
     "fred": 1,
-    "yahoo": 1
+    "yahoo": 2
   },
-  "generado_utc": "2026-12-15T06:04:58Z",
+  "generado_utc": "2026-12-16T06:04:51Z",
   "modelos": {
     "bvar_sv": {
-      "en_estres_hoy": true,
+      "en_estres_hoy": false,
       "es_probabilidad_regimen": true,
       "estado": "ok",
       "habilitado": false,
       "motivo_habilitacion": "en_rodaje",
-      "valor": 0.409
+      "valor": 0.3071
     },
     "dcc": {
       "en_estres_hoy": false,
@@ -97,7 +97,7 @@
       "estado": "ok",
       "habilitado": false,
       "motivo_habilitacion": "en_rodaje",
-      "valor": 0.0909
+      "valor": 0.0539
     },
     "gar": {
       "en_estres_hoy": false,
@@ -108,12 +108,12 @@
       "valor": null
     },
     "garch_t": {
-      "en_estres_hoy": true,
+      "en_estres_hoy": false,
       "es_probabilidad_regimen": false,
       "estado": "ok",
       "habilitado": false,
       "motivo_habilitacion": "en_rodaje",
-      "valor": 0.9191
+      "valor": 0.1706
     },
     "ms_var_corto": {
       "en_estres_hoy": false,
