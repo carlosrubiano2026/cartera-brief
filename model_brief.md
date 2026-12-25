@@ -1,27 +1,31 @@
 # DETECTORES DE REGIMEN
 
-**Generado (UTC, ISO 8601):** 2026-12-24T06:04:53Z
-**Caducidad (UTC, ISO 8601):** 2026-12-25T18:04:53Z -- TTL=36h, FIJADO por Carlos el 2026-09-10 (ver src/run_models.py, TTL_BRIEF_HORAS, para el argumento completo y la condicion de reapertura). Pasada esta fecha, este documento NO debe usarse para decidir sin verificar antes que la publicacion de hoy funciono.
+**Generado (UTC, ISO 8601):** 2026-12-25T13:27:08Z
+**Caducidad (UTC, ISO 8601):** 2026-12-27T01:27:08Z -- TTL=36h, FIJADO por Carlos el 2026-09-10 (ver src/run_models.py, TTL_BRIEF_HORAS, para el argumento completo y la condicion de reapertura). Pasada esta fecha, este documento NO debe usarse para decidir sin verificar antes que la publicacion de hoy funciono.
 
-**Código en producción:** 56c3ed3701656a54a9fdad6cba054d674d9d4a44 (SIN_CAMBIOS 56c3ed3701656a54a9fdad6cba054d674d9d4a44; estado 2026-12-24T06:00:04Z)
+**Código en producción:** 56c3ed3701656a54a9fdad6cba054d674d9d4a44 (SIN_CAMBIOS 56c3ed3701656a54a9fdad6cba054d674d9d4a44; estado 2026-12-25T06:05:41Z)
 
 > **FALLO_CORRECTOR_TOCO_PRODUCCION (corrida del 2026-12-07):** antes: rama=main head=9d432d4f481e1ce7142cc2617eea01aaca60a5d0 status_sha256=4d5cace10e0e462a758772bb866fa3142d32ba8b9f5df12810decf67489297cb contenido_sha256=d08b1d5ddbffb77987e6b47bbeb365efc50ed80e6b4be865bbb5e26101ce6d7a env_sha256=8592c42675dd87097637517e2fd01c1ff5ce4fd0c7e4bea3d29b60f12e863489 data_sha256=dd203241d46fc68450e8cfdfbb872109ef270b2cc176fe3d238b21789f4f19c3 gitconfig_sha256=5c8bc577619d719eeaffdfb839165f20ace7b9b1232e8c2a0157a22847abe8e4 refs_sha256=c6ddc4cf1aa2178643c5fe24035569da54634d242f6180913ca78410b374973d; despues: rama=main head=9d432d4f481e1ce7142cc2617eea01aaca60a5d0 status_sha256=4d5cace10e0e462a758772bb866fa3142d32ba8b9f5df12810decf67489297cb contenido_sha256=2841b9a3f8e8f97b75777f11bb46b9cbd1b9b634a1567f3541b66a0c647fcd82 env_sha256=8592c42675dd87097637517e2fd01c1ff5ce4fd0c7e4bea3d29b60f12e863489 data_sha256=dd203241d46fc68450e8cfdfbb872109ef270b2cc176fe3d238b21789f4f19c3 gitconfig_sha256=5c8bc577619d719eeaffdfb839165f20ace7b9b1232e8c2a0157a22847abe8e4 refs_sha256=c6ddc4cf1aa2178643c5fe24035569da54634d242f6180913ca78410b374973d. No se reparó automáticamente: revisar a mano el checkout de producción.
 
-**Revisor vs producción:** la corrida del 2026-12-23 no cambió la huella medida del checkout (rama, HEAD, status, contenido modificado, .env*, data/**, .git/config, refs/heads y stash)
+**Revisor vs producción:** la corrida del 2026-12-24 no cambió la huella medida del checkout (rama, HEAD, status, contenido modificado, .env*, data/**, .git/config, refs/heads y stash)
 
-**Revisor (corrida del 2026-12-23):** 0 revisados, 0 mergeados, 0 cambios pedidos, 0 atascados, 0 cerrados (real)
+> **FALLO_LOCK_PRODUCCION (2026-12-25T08:07:48Z):** auditor no obtuvo el lock de produccion en 60 min y no corrio; dueno del lock: pid=26303 agente=run_daily desde=2026-12-25T06:05:41Z.
+
+> **FALLO_LOCK_PRODUCCION (2026-12-25T10:15:04Z):** revisor no obtuvo el lock de produccion en 60 min y no corrio; dueno del lock: pid=26303 agente=run_daily desde=2026-12-25T06:05:41Z.
+
+**Revisor (corrida del 2026-12-24):** 0 revisados, 0 mergeados, 0 cambios pedidos, 0 atascados, 0 cerrados (real)
 
 ## Frescura de los datos
 
 - **MS-VAR**: input mas viejo hace 2 dia(s) (fuente: fred).
 - **MS-VAR (largo)**: input mas viejo hace 2 dia(s) (fuente: fred).
-- **BVAR-SV**: input mas viejo hace 2 dia(s) (fuente: fred).
+- **BVAR-SV**: input mas viejo hace 3 dia(s) (fuente: fred).
 - **cDCC**: input mas viejo hace 2 dia(s) (fuente: fred).
 - **GARCH-t**: input mas viejo hace 1 dia(s) (fuente: yahoo).
 - fuente **binance** (mejor caso): 0 dia(s).
 - fuente **fred** (mejor caso): 1 dia(s).
 - fuente **yahoo** (mejor caso): 1 dia(s).
-- fuente **indices_lectura** (mejor caso): 6 dia(s).
+- fuente **indices_lectura** (mejor caso): 7 dia(s).
 
 **IMPORTANTE**: la frescura de arriba es POR FUENTE/MODELO, no del panel entero -una fila de hoy de Binance (cotiza 24/7) no implica que las series macro de un modelo esten al dia. Ver `output/model_results.json` (`fuentes`/`modelos.*.frescura_input`) para el detalle completo por serie.
 
@@ -29,19 +33,19 @@
 
 Fuente: API de Binance (src/collect_binance.py), NO portafolio.md. Solo porcentajes: este brief es publico y no publica cantidades, precios ni valores en USD.
 
-**Capturado (UTC):** 2026-12-24T06:00:12Z -- hace 0.1 h. **Caducidad de estos pesos (UTC):** 2026-12-25T18:00:12Z (TTL del brief, contado desde la captura).
+**Capturado (UTC):** 2026-12-25T06:05:48Z -- hace 7.4 h. **Caducidad de estos pesos (UTC):** 2026-12-26T18:05:48Z (TTL del brief, contado desde la captura).
 
 **Objetivo del gatillo G1: el objetivo ERC** (`w_objetivo_erc`, la regla del aporte desde 2026-10-03; objetivos_rebalanceo, 2026-12-07). La desviacion y el ratio se miden sobre el peso INVERTIDO (las siete posiciones, sin USDT), que es lo que reparte el ERC. La ultima columna (objetivo de portfolio.yaml) es PROVISIONAL y NO dispara G1.
 
 | Posicion | Peso real (invertido) | Objetivo ERC (gatillo G1) | Desviacion vs ERC | Ratio real/ERC | Peso real (sobre el total) | Objetivo portfolio.yaml (provisional, no dispara) |
 |---|---|---|---|---|---|---|
-| BTC | 13.4% | 13.2% | +0.2pp | 1.02x | 13.2% | 24.0% |
-| SPYB | 26.8% | 27.4% | -0.7pp | 0.97x | 26.4% | 20.0% |
-| ETH | 10.3% | 10.0% | +0.2pp | 1.02x | 10.1% | 15.0% |
-| SMHB | 11.2% | 8.3% | +2.9pp | 1.35x | 11.0% | 10.0% |
-| BNSOL | 8.8% | 9.5% | -0.7pp | 0.93x | 8.7% | 10.0% |
-| BNB | 4.0% | 4.3% | -0.3pp | 0.92x | 3.9% | 10.0% |
-| PAXG | 25.6% | 27.3% | -1.7pp | 0.94x | 25.3% | 10.0% |
+| BTC | 13.8% | 13.2% | +0.6pp | 1.05x | 13.6% | 24.0% |
+| SPYB | 26.6% | 27.4% | -0.9pp | 0.97x | 26.2% | 20.0% |
+| ETH | 10.4% | 10.0% | +0.3pp | 1.03x | 10.2% | 15.0% |
+| SMHB | 11.0% | 8.3% | +2.7pp | 1.33x | 10.9% | 10.0% |
+| BNSOL | 9.0% | 9.5% | -0.5pp | 0.95x | 8.9% | 10.0% |
+| BNB | 4.0% | 4.3% | -0.3pp | 0.93x | 4.0% | 10.0% |
+| PAXG | 25.2% | 27.3% | -2.1pp | 0.93x | 24.9% | 10.0% |
 
 Resto no declarado (p.ej. USDT): 1.3%.
 
@@ -50,7 +54,7 @@ Reespecificacion por modelo (el rodaje de cada uno cuenta desde la suya, no de u
 - **MS-VAR (largo)**: 2026-08-22 (4.1 meses, EN RODAJE)
 - **BVAR-SV**: 2026-08-22 (4.1 meses, EN RODAJE)
 - **cDCC**: 2026-11-17 (1.2 meses, EN RODAJE)
-- **GARCH-t**: 2026-08-23 (4.0 meses, EN RODAJE)
+- **GARCH-t**: 2026-08-23 (4.1 meses, EN RODAJE)
 
 > **EN RODAJE**: MS-VAR, MS-VAR (largo), BVAR-SV, cDCC, GARCH-t siguen acumulando historial (umbral 6 meses desde su propia respec_fecha). Mientras cualquiera este en rodaje, **ninguna salida informa una decision** -se registran para medir la tasa de falsos positivos antes de darles voz.
 
@@ -58,11 +62,11 @@ Reespecificacion por modelo (el rodaje de cada uno cuenta desde la suya, no de u
 
 | Modelo | Estadistico | Valor | Umbral | Vota | Obs | Estado |
 |---|---|---|---|---|---|---|
-| MS-VAR | frac 20d en estres | — | 0.50 | no | 766 | retirado · rodaje |
-| MS-VAR (largo) | estres confirmado >=2d (hoy) | 0.000 | 0.50 | no | 9228 | ok · rodaje |
+| MS-VAR | frac 20d en estres | — | 0.50 | no | 767 | retirado · rodaje |
+| MS-VAR (largo) | estres confirmado >=2d (hoy) | 0.000 | 0.50 | no | 9229 | ok · rodaje |
 | BVAR-SV | P(sigma_T > q90) | 0.108 | 0.35 | no | 760 | ok · rodaje |
-| cDCC | pctl_corr (NO prob.) | 0.508 | 0.90 | no | 766 | ok · rodaje |
-| GARCH-t | extremeza BTC (2 colas) | 0.372 | 0.90 | no | 7 | ok · rodaje |
+| cDCC | pctl_corr (NO prob.) | 0.699 | 0.90 | no | 767 | ok · rodaje |
+| GARCH-t | extremeza BTC (2 colas) | 0.846 | 0.90 | no | 7 | ok · rodaje |
 
 **Concordancia: 0 de 4 modelos evaluables.** Cada estadistico tiene una nula DISTINTA (MS-VAR ~0.01, BVAR-SV 0.10 por construccion, cDCC ~0.50, GARCH-t U(0,1) bajo H0 (media 0.50; P(valor >= 0.90)=0.10)) y VARIOS DE ELLOS NO SON PROBABILIDADES DE REGIMEN COMPARABLES ENTRE SI -pctl_corr de cDCC es un rango percentil, la extremeza de GARCH-t es |2*percentil-1|-: no compares las cifras entre si.
 
@@ -76,13 +80,13 @@ retirado: negativo informativo -ver 'CIERRE DE PANEL_CORTO' en el docstring de m
 
 ## MS-VAR (largo) — regimen de comovimiento macro
 
-MSH-VAR(1) sobre `r_NASDAQCOM`, `d_VIXCLS`, `d_BAA10Y`, PANEL_LARGO (T=9228d, muestra macro sin BTC). Estimado por EM (Hamilton-Kim), no por MLE directa -ver models/msvar.py.
+MSH-VAR(1) sobre `r_NASDAQCOM`, `d_VIXCLS`, `d_BAA10Y`, PANEL_LARGO (T=9229d, muestra macro sin BTC). Estimado por EM (Hamilton-Kim), no por MLE directa -ver models/msvar.py.
 
 | Ajuste | Valor |
 |---|---|
-| log-verosimilitud | -7008.6 |
+| log-verosimilitud | -7008.7 |
 | parametros | 29 |
-| AIC / BIC | 14075.2 / 14281.9 |
+| AIC / BIC | 14075.3 / 14282.1 |
 | convergencia (EM) | si |
 | iteraciones EM | 32 |
 
@@ -91,14 +95,14 @@ MSH-VAR(1) sobre `r_NASDAQCOM`, `d_VIXCLS`, `d_BAA10Y`, PANEL_LARGO (T=9228d, mu
 | Regimen | p_ii | Duracion esperada | Prob. ergodica | |Sigma| |
 |---|---|---|---|---|
 | calma | 0.939 | 16.4d | 0.722 | 1.237e-04 |
-| estres | 0.841 | 6.3d | 0.278 | 4.770e-02 |
+| estres | 0.841 | 6.3d | 0.278 | 4.773e-02 |
 
 **Chequeo cruzado de arranques**: dispersion de duracion **0.00% → identificado**, peor entrada de A **0.00%** (0% = las 9 entradas identicas entre los 3 arranques).
 
 
-Ratio |Sigma| estres/calma: **385.7x** (minimo 3). Duracion del regimen de estres: **6.3d** (minimo 5).
+Ratio |Sigma| estres/calma: **385.8x** (minimo 3). Duracion del regimen de estres: **6.3d** (minimo 5).
 
-**Voto de hoy (histeresis de 2d):** sin confirmar -probabilidad suavizada de hoy: 0.071. La histeresis es una capa de LECTURA sobre la probabilidad ya calculada (no cambia el filtro ni la estimacion) -motivada por que el 52.23% de las probabilidades no nitidas de este panel son tramos aislados de mediana 2 dias, no ambiguedad estructural sostenida (ver models/msvar.py).
+**Voto de hoy (histeresis de 2d):** sin confirmar -probabilidad suavizada de hoy: 0.030. La histeresis es una capa de LECTURA sobre la probabilidad ya calculada (no cambia el filtro ni la estimacion) -motivada por que el 52.23% de las probabilidades no nitidas de este panel son tramos aislados de mediana 2 dias, no ambiguedad estructural sostenida (ver models/msvar.py).
 
 **Limitacion conocida de A (documentada, no oculta):** la entrada NASDAQCOM←BAA10Y sale con t=1.048 en el Hessiano del optimo de EM -identificada (0% de dispersion entre arranques) pero imprecisa, consistente con eficiencia de mercado a frecuencia diaria mas que con un fallo de identificacion. Verificado que no degrada la clasificacion: perturbar A a lo largo de su direccion de menor curvatura (±1 SE) cambia la probabilidad suavizada como maximo 0.033 en toda la muestra (umbral 0.05).
 
@@ -106,7 +110,7 @@ Ratio |Sigma| estres/calma: **385.7x** (minimo 3). Duracion del regimen de estre
 
 | Serie | sd calma | sd estres | ratio |
 |---|---|---|---|
-| r_NASDAQCOM | 0.883 | 2.366 | 2.68 |
+| r_NASDAQCOM | 0.883 | 2.367 | 2.68 |
 | d_VIXCLS | 0.831 | 2.841 | 3.42 |
 | d_BAA10Y | 0.021 | 0.047 | 2.26 |
 
@@ -164,18 +168,18 @@ cDCC (Aielli 2013) sobre `r_BTCUSDT`, `r_NASDAQ100`, `d_BAMLH0A0HYM2`. `pctl_cor
 
 | Diagnostico | Valor |
 |---|---|
-| pctl_corr (hoy) | 0.508 |
-| rho_avg (hoy) | -0.163 |
+| pctl_corr (hoy) | 0.699 |
+| rho_avg (hoy) | -0.150 |
 | rho_avg (mediana historica) | -0.163 |
-| persistencia_dcc (a+b) | 0.561 |
+| persistencia_dcc (a+b) | 0.562 |
 | convergio | si |
 **Correlacion condicional de hoy, por par**
 
 | Par | rho_hoy |
 |---|---|
-| r_BTCUSDT / r_NASDAQ100 | 0.323 |
-| r_BTCUSDT / d_BAMLH0A0HYM2 | -0.202 |
-| r_NASDAQ100 / d_BAMLH0A0HYM2 | -0.609 |
+| r_BTCUSDT / r_NASDAQ100 | 0.371 |
+| r_BTCUSDT / d_BAMLH0A0HYM2 | -0.240 |
+| r_NASDAQ100 / d_BAMLH0A0HYM2 | -0.582 |
 
 ---
 
@@ -185,13 +189,13 @@ GARCH(1,1)-t (MLE conjunta de nu) por posicion de config/portfolio.yaml. SPYB/SM
 
 | Posicion | n_obs | nu | categoria | hoy_percentil | VaR99 (sigma) |
 |---|---|---|---|---|---|
-| BTC | 1117 | 4.16 | cola pesada | 0.686 | 2.64 |
-| ETH | 1117 | 3.76 | cola pesada | 0.706 | 2.66 |
-| BNSOL | 1117 | 6.52 | cola pesada | 0.729 | 2.55 |
-| BNB | 1117 | 3.99 | cola pesada | 0.789 | 2.65 |
-| PAXG | 1117 | 3.58 | cola pesada | 0.912 | 2.66 |
-| SPYB | 8533 | 6.41 | cola pesada | 0.720 | 2.55 |
-| SMHB | 6678 | 9.32 | cola pesada | 0.663 | 2.48 |
+| BTC | 1118 | 4.17 | cola pesada | 0.923 | 2.64 |
+| ETH | 1118 | 3.76 | cola pesada | 0.794 | 2.66 |
+| BNSOL | 1118 | 6.54 | cola pesada | 0.862 | 2.55 |
+| BNB | 1118 | 4.00 | cola pesada | 0.853 | 2.65 |
+| PAXG | 1118 | 3.58 | cola pesada | 0.305 | 2.66 |
+| SPYB | 8534 | 6.41 | cola pesada | 0.728 | 2.55 |
+| SMHB | 6679 | 9.31 | cola pesada | 0.429 | 2.48 |
 
 `hoy_percentil` es donde cae el retorno de HOY en la distribucion t ajustada (0.5=mediana, cerca de 0 o 1=movimiento extremo). `nu` por encima de ~10 se reporta como categoria ("cola moderada o gaussiana"), no como numero puntual -la informacion de Fisher sobre nu decae ahi y el valor exacto deja de ser fiable, aunque el VaR/ES que se deriva de el casi no cambia en esa zona.
 
@@ -227,10 +231,10 @@ Construidos por bancos centrales o academicos sobre decenas o cientos de series 
 Sin concordancia. Nada que evaluar por esta via.
 
 - **MS-VAR**: negativo informativo -ver 'CIERRE DE PANEL_CORTO' en el docstring de models/msvar.py: cinco vias independientes (backfill de BTC a 3x la muestra sin cambio material, sustitucion del spread HY truncado por BAA10Y, cuarta serie de oro sin senal de refugio, benchmark independiente de persistencia dos ordenes de magnitud mas lento, prueba de falsacion del mecanismo de conflacion varianza/correlacion) apuntan a que el comovimiento no forma regimenes sostenidos a esta frecuencia -no es un problema de datos ni de metodo. El codigo de estimacion (models/msvar.py: fit/fit_em) sigue intacto, invocable a mano.
-- **MS-VAR (largo)**: EM (Hamilton-Kim), identificado: dispersion entre arranques 0.00%, |Sigma| ratio 385.7x, duracion 6.3d. Vota con histeresis de 2d sobre p>0.5 -ver 'REGLA DE HISTERESIS' en models/msvar.py (validado: RCM=17.39, alineacion 6/6 episodios de estres historicos, sensibilidad de A 0.033<0.05). p_suavizada de hoy=0.0714, confirmado_estres_hoy=no (2d consecutivos).
+- **MS-VAR (largo)**: EM (Hamilton-Kim), identificado: dispersion entre arranques 0.00%, |Sigma| ratio 385.8x, duracion 6.3d. Vota con histeresis de 2d sobre p>0.5 -ver 'REGLA DE HISTERESIS' en models/msvar.py (validado: RCM=17.39, alineacion 6/6 episodios de estres historicos, sensibilidad de A 0.033<0.05). p_suavizada de hoy=0.0304, confirmado_estres_hoy=no (2d consecutivos).
 - **BVAR-SV**: P(sigma_T > q90 de su propia trayectoria); nula=0.10. sigma_T=1.42 vs mediana 1.32, persistencia phi=0.88
-- **cDCC**: pctl_corr=0.508 (rango percentil, NO probabilidad); rho_hoy(pares)=[0.32, -0.2, -0.61], persistencia_dcc=0.561
-- **GARCH-t**: p_stress = extremeza de dos colas de BTC (|2*hoy_percentil-1|); hoy_percentil BTC=0.686; proxies: SPYB<-SPY, SMHB<-SMH
+- **cDCC**: pctl_corr=0.699 (rango percentil, NO probabilidad); rho_hoy(pares)=[0.37, -0.24, -0.58], persistencia_dcc=0.562
+- **GARCH-t**: p_stress = extremeza de dos colas de BTC (|2*hoy_percentil-1|); hoy_percentil BTC=0.923; proxies: SPYB<-SPY, SMHB<-SMH
 
 ---
 Los modelos no emiten senal de compra ni de venta. Estiman el estado latente de las variables que ya se vigilan. La decision sigue gobernada por los cinco gatillos de las instrucciones del proyecto.
